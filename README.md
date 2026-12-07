@@ -8,7 +8,7 @@
 
 ## 页面模板 / 可调用脚本 / 可调用样式
 我有一些自己写的页面模板，这里列出链接:  
-* [某鸭的文章页面模板(小鸡习下的html页面)](https://github.com/DuckDuckStudio/Articles/blob/main/docs/某鸭的文章页面模板.html)
+* [某鸭的文章页面模板(小鸡习下的html页面)](https://github.com/DuckDuckStudio/Articles/blob/main/docs/public/某鸭的文章页面模板.html)
 
 同时，本仓库也提供了一些可直接调用的脚本/样式:  
 * 芙芙工具箱通用样式
@@ -63,10 +63,6 @@
 ### 这个网站使用什么技术架构？
 很“素”，就 HTML + CSS + TS。  
 [歌单播放](https://github.com/DuckDuckStudio/yazicbs.github.io/blob/main/zh_cn/js/SongList.mts)使用 [APlayer](https://github.com/DIYgod/APlayer)，歌曲音频大多来自网易云音乐。  
-
-### 为什么不直接用 Markdown 写文章？
-我已经尝试这样做了，我用 [docsify](https://docsify.js.org/) 部署了部分 Markdown 写的文章，[~~小鸡习~~](https://duckduckstudio.github.io/Articles/)的文章就是用 Markdown 写的。  
-但是 [docsify](https://docsify.js.org/) 对 SEO 似乎不太友好，我后面可能会试点其他的方法。
 
 ### 为什么仓库历史看起来怪怪的？
 我为了减少仓库大小，重新上传过整个仓库，丢弃了历史提交记录。
