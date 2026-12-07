@@ -1,6 +1,6 @@
 {
     "$schema": "https://json-schema.org/draft/2020-12/schema",
-    "$id": "https://duckduckstudio.github.io/yazicbs.github.io/Tools/Sundry/config/schema/1.2.json",
+    "$id": "https://duckduckstudio.github.io/Sundry/schema/config/1.2.json",
     "title": "Sundry 配置文件版本 1.2 Schema",
     "description": "Sundry 配置文件 config.json 版本 1.2 Schema",
     "type": "object",
