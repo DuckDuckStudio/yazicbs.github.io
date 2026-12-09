@@ -28,7 +28,7 @@ jobs:
         with:
           file_type: "html"
           ignore_file: "debug.html,404.html,跳转页面"
-          label: "DEV-已启用自动合并,工作流,DEV-开发分支合并"
+          label: "DEV-已启用自动合并,chore"
           auto_merge: "压缩合并"
           debug: true # 启用调试输出
           # 其他参数默认
