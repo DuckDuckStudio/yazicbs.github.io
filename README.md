@@ -40,31 +40,7 @@
 
 以上这些主要是我自己用。
 
-## Q&A
-### 为啥要建立这个网页？
-因为我之前是学校编程社团的，就自己尝试着做了一个简易的网站。  
-类似于这样的：  
-```html
-<html>
-  <head>
-    <title>xxx</title>
-  </head>
-  <body>
-    <div>
-      <h1>欢迎来到某鸭的网站</h1>
-      <a href="xxx">点击进入我的bilibili主页</a>
-    </div>
-  </body>
-</html>
-```
-后面又想到我的账号可能可以写一个网页来推广(最初目的)，于是便有了这个网页。  
-再后来，我就渐渐的把这个网页写成了个人的网页。  
-
-### 这个网站使用什么技术架构？
-很“素”，就 HTML + CSS + TS。  
-[歌单播放](https://github.com/DuckDuckStudio/yazicbs.github.io/blob/main/zh_cn/js/SongList.mts)使用 [APlayer](https://github.com/DIYgod/APlayer)，歌曲音频大多来自网易云音乐。  
-
-### 为什么仓库历史看起来怪怪的？
+## 为什么仓库历史看起来怪怪的？
 我为了减少仓库大小，重新上传过整个仓库，丢弃了历史提交记录。
 我自己本地有留着纪念，但感觉好像也只是占空间。  
 刚刚 `git log --reverse` 看了下本地的，第一个提交时间是 `Sat May 14 15:16:17 2022 +0800`。
