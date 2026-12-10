@@ -21,7 +21,7 @@
     "sass": "sass \"Tools/GitHubView/style.scss:Tools/GitHubView/style.css\" \"zh_cn/css/灯笼.scss:zh_cn/css/灯笼.css\""
   },
   "dependencies": {
-    "js-yaml": "^5.5.0"
+    "js-yaml": "^5.5.1"
   },
   "devDependencies": {
     "@eslint/css": "^2.0.1",
