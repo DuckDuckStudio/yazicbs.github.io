@@ -85,7 +85,8 @@ jobs:
           rm -rv .action_scripts
           rm -rv node_modules
           rm -v .gitignore
-          rm -v eslint.config.js
+          rm -v .oxfmtrc.json
+          rm -v .oxlintrc.json
           rm -v README.md
           rm -v Tools/chinese_git/notice/Notice.md
           rm -v tsconfig.json
