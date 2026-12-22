@@ -1,4 +1,4 @@
-name: Eslint
+name: Lint
 
 on:
   push:
@@ -9,7 +9,7 @@ on:
 permissions: {}
 
 jobs:
-  eslint:
+  lint:
     runs-on: ubuntu-latest
 
     steps:
@@ -25,6 +25,6 @@ jobs:
           install: true
           require-lockfile: true
 
-      - name: 运行 Eslint
+      - name: 运行 Lint
         shell: bash
         run: pnpm run lint
